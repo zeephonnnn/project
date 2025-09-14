@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sapondanai Krainara — Portfolio</title>
+  <meta name="description" content="Portfolio ของ Sapondanai Krainara — งาน, โปรเจกต์, ติดต่อ" />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#06b6d4;--muted:#94a3b8;--glass: rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial; background:linear-gradient(180deg,#071124 0%, #081426 60%);color:#e6eef6;line-height:1.5;overflow-x:hidden}
+    .container{max-width:1000px;margin:36px auto;padding:24px;animation:fadeIn 1.2s ease}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;animation:slideDown 1s ease}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700;animation:spinIn 1.5s ease}
+    nav a{color:var(--muted);text-decoration:none;margin-left:14px;position:relative}
+    nav a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:2px;background:var(--accent);transition:0.3s}
+    nav a:hover{color:#fff}
+    nav a:hover::after{width:100%}
+
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;margin-top:28px;align-items:center}
+    .hero h1{font-size:32px;margin:0 0 8px;animation:fadeInUp 1s ease}
+    .hero p{color:var(--muted);margin:0 0 16px;animation:fadeInUp 1.4s ease}
+    .cta{display:inline-block;padding:10px 16px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#7c3aed);color:#021024;font-weight:600;text-decoration:none;transition:transform 0.3s}
+    .cta:hover{transform:scale(1.05)}
+
+    .card{background:var(--card);border-radius:14px;padding:18px;box-shadow:0 6px 20px rgba(2,6,23,0.6);backdrop-filter:blur(6px);transition:transform 0.3s,box-shadow 0.3s;opacity:0;transform:translateY(30px)}
+    .card.visible{opacity:1;transform:translateY(0);transition:all 0.8s ease}
+
+    .profile{display:flex;gap:18px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:12px;background:linear-gradient(180deg,#1e293b,#0b1220);display:flex;align-items:center;justify-content:center;font-size:34px;animation:float 3s ease-in-out infinite}
+    .skills{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+    .skill{background:var(--glass);padding:6px 10px;border-radius:999px;color:var(--muted);font-size:13px;transition:background 0.3s,color 0.3s}
+    .skill:hover{background:var(--accent);color:#021024}
+
+    section{margin-top:22px}
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .project-img{height:140px;border-radius:10px;background:linear-gradient(180deg,#0b1220,#071124);display:flex;align-items:center;justify-content:center;color:var(--muted);transition:transform 0.4s}
+    .project-img:hover{transform:scale(1.05)}
+
+    footer{margin-top:28px;color:var(--muted);font-size:13px;text-align:center;animation:fadeIn 2s ease}
+
+    @media(max-width:880px){.hero{grid-template-columns:1fr;}.avatar{width:96px;height:96px}}
+
+    /* Animations */
+    @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+    @keyframes slideDown{from{transform:translateY(-30px);opacity:0}to{transform:translateY(0);opacity:1}}
+    @keyframes spinIn{from{transform:rotate(-180deg);opacity:0}to{transform:rotate(0);opacity:1}}
+    @keyframes fadeInUp{from{transform:translateY(30px);opacity:0}to{transform:translateY(0);opacity:1}}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">SK</div>
+        <div>
+          <div style="font-weight:700">Sapondanai Krainara</div>
+          <div class="muted" style="font-size:13px">Software & UX developer — Portfolio</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#projects">เกี่ยวกับ</a>
+        <a href="#about">โปรเจกต์</a>
+        <a href="#contact">ติดต่อ</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>สวัสดีครับ — ผมคือ Sapondanai</h1>
+          <p>นักพัฒนาเว็บและออกแบบประสบการณ์ผู้ใช้ (UI/UX) — สร้างแอปที่ใช้งานง่ายและดูดี มีตัวอย่างโปรเจกต์ทั้งเว็บและแอปมือถือด้านล่าง</p>
+          <a class="cta" href="#projects">ดูโปรเจกต์ของผม</a>
+
+          <div style="margin-top:18px" class="card">
+            <div class="profile">
+              <div class="avatar">SK</div>
+              <div>
+                <div style="font-weight:700">Sapondanai Krainara</div>
+                <div class="muted">นักพัฒนา | นักออกแบบ UX | สายเว็ป</div>
+                <div class="skills">
+                  <span class="skill">HTML</span>
+                  <span class="skill">CSS</span>
+                  <span class="skill">JavaScript</span>
+                  <span class="skill">React</span>
+                  <span class="skill">Figma</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <aside class="card">
+          <h3 style="margin:0 0 10px">สรุปด่วน</h3>
+          <div class="muted">อายุ: 19 • ที่อยู่: Surat Thani • พร้อมรับงานฝึกงาน/โปรเจกต์</div>
+          <div style="margin-top:12px" class="contact-row">
+            <a class="btn-outline" href="mailto:sapondanai@example.com">ส่งอีเมล</a>
+            <a class="btn-outline" href="https://github.com/sapondanai" target="_blank">GitHub</a>
+            <a class="btn-outline" href="https://sapondanai.github.io/" target="_blank">Demo</a>
+          </div>
+        </aside>
+      </section>
+
+      <section id="projects" class="card">
+        <h2>โปรเจกต์เด่น</h2>
+        <div class="grid-3" style="margin-top:12px">
+          <article>
+            <div class="project-img">รูปตัวอย่างโปรเจกต์ 1</div>
+            <h3 style="margin:8px 0 4px">Booking App</h3>
+            <div class="muted" style="font-size:13px">แอปจองห้อง — React, Firebase</div>
+          </article>
+          <article>
+            <div class="project-img">รูปตัวอย่างโปรเจกต์ 2</div>
+            <h3 style="margin:8px 0 4px">Portfolio Site</h3>
+            <div class="muted" style="font-size:13px">เว็บไซต์แสดงผลงาน — HTML/CSS</div>
+          </article>
+          <article>
+            <div class="project-img">รูปตัวอย่างโปรเจกต์ 3</div>
+            <h3 style="margin:8px 0 4px">Mobile UI</h3>
+            <div class="muted" style="font-size:13px">ออกแบบหน้าจอมือถือ — Figma</div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="card">
+          <h2>เกี่ยวกับผม</h2>
+          <p class="muted">ผมเรียนคณะเทคโนโลยีสารสนเทศ สาขาพัฒนา Software & UX ที่มหาวิทยาลัยราชภัฏสุราษฎร์ธานี สนใจการออกแบบระบบที่ใช้งานง่ายและมีประสิทธิภาพ ทำงานด้วย HTML, CSS, JavaScript และ React</p>
+          <div style="margin-top:10px">
+            <strong>ทักษะเพิ่มเติม:</strong>
+            <div class="skills" style="margin-top:8px">
+              <span class="skill">Responsive Design</span>
+              <span class="skill">User Testing</span>
+              <span class="skill">Git</span>
+              <span class="skill">SQL</span>
+            </div>
+          </div>
+      </section>
+
+      <section id="contact" class="card">
+          <h2>ติดต่อ</h2>
+          <p class="muted">ต้องการร่วมงานหรือสอบถามเพิ่มเติม ส่งข้อความมาที่อีเมลหรือผ่านช่องทางด้านล่าง</p>
+          <div style="margin-top:12px">
+            <form onsubmit="event.preventDefault(); alert('ส่งข้อความเรียบร้อย! (ทดสอบในตัวอย่าง)');" style="animation:fadeInUp 1s ease">
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <input type="text" placeholder="ชื่อ" required style="flex:1;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit" />
+                <input type="email" placeholder="อีเมล" required style="flex:1;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit" />
+              </div>
+              <textarea placeholder="ข้อความ" required style="width:100%;margin-top:8px;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit;height:120px"></textarea>
+              <div style="margin-top:8px;display:flex;justify-content:flex-end">
+                <button type="submit" class="cta">ส่งข้อความ</button>
+              </div>
+            </form>
+
+            <div style="margin-top:14px" class="muted">หรือส่งอีเมลตรงๆ: <a href="mailto:sapondanai@example.com">sapondanai@example.com</a></div>
+          </div>
+      </section>
+
+    </main>
+
+    <footer>
+      © <span id="year"></span> Sapondanai Krainara — สร้างด้วย ❤️
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Scroll animation: แสดง card ทีละส่วนเมื่อเลื่อนเห็น
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('visible');
+        }
+      });
+    },{threshold:0.1});
+
+    document.querySelectorAll('.card').forEach(card => {
+      observer.observe(card);
+    });
+  </script>
+</body>
+</html>
